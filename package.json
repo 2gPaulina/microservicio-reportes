@@ -1,0 +1,15 @@
+{
+  "name": "microservicio-reportes",
+  "version": "1.0.0",
+  "description": "Microservicio de reportes (Node.js/Express) conectado a MongoDB Atlas",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.10.0"
+  }
+}
